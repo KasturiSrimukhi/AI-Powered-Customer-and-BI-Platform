@@ -101,7 +101,7 @@ The repository includes a Render Blueprint (`render.yaml`) and a slim
 
 ### One-click Blueprint deploy
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/SurajiRasagna/AI-POWERED-CUSTOMER-AND-BUSINESS-INTELLIGENCE-PLATFORM)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/KasturiSrimukhi/AI-Powered-Customer-and-BI-Platform.git)
 
 1. Sign in to Render and approve the Blueprint.
 2. Render creates the `ai-customer-bi` web service plus a free Postgres
